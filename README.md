@@ -1,40 +1,85 @@
-# 👋 Hi, I'm Ishrath Begum!
+markdown💜 Hey, I'm Ishrath Begum!
 
-### B.Tech CSE (AI & ML) Student | Aspiring Full-Stack Developer | Future AI Builder 🚀
+🎓 B.Tech CSE (AI & ML) Student | Aspiring Developer
 
-🌱 Currently learning Python & GitHub
-🎯 Goal: To learn, build real projects and grow as a developer
-💬 Ask me about: Python, College Life, Learning to Code
-⚡ Fun fact: I started coding in college and I'm obsessed with building things now!
-
----
-
-## 🛠️ Tech Stack & Technologies
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-### Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Backend Development
-🌱 Currently exploring backend development.
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=600&lines=DREAM+%E2%80%A2+CODE+%E2%80%A2+BUILD;Learning+Python+%F0%9F%90%8D;Building+my+developer+journey+%F0%9F%92%9C" />
+</p>
 
 ---
 
-### 📊 GitHub Stats
-![Ishrath's GitHub stats](https://github-readme-stats.vercel.app/api?username=ishrathtech&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ishrathtech&layout=compact&theme=radical)
+🌷 About Me
+
+- 🎓 First-year B.Tech CSE (AI & ML) student
+- 🐍 Currently learning Python
+- 💻 Exploring Frontend & Backend Development
+- 🚀 Interested in building real-world projects
+- 🌱 Learning something new every day
 
 ---
 
-### 🤝 Connect with me
-[![GitHub](https://img.shields.io/badge/GitHub-ishrathtech-black?style=for-the-badge&logo=github)](https://github.com/ishrathtech)
+🛠️ Languages & Technologies
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+---
+
+💜 My Projects
+
+### 1. 🧮 Calculator
+A Python-based calculator project.
+- Performs basic arithmetic operations
+- Takes user input
+- Displays calculated results
+
+🔗 [View Calculator Repository](https://github.com/ishrathtech/python-projects)
+
+### 2. 🎮 Hangman Game
+A word-guessing game built using Python.
+- Random word selection
+- Letter guessing
+- Tracks remaining lives
+- Displays guessed letters
+
+🔗 [View Hangman Repository](https://github.com/ishrathtech/python-projects)
+
+---
+
+📚 Currently Learning
+
+- Python Programming
+- Problem Solving
+- Frontend Development
+- Backend Development
+- Git & GitHub
+
+---
+
+🎯 My Goals
+
+- Build more Python projects
+- Become confident in programming
+- Learn Full Stack Web Development
+- Explore Artificial Intelligence & Machine Learning
+- Contribute to open-source projects
+
+---
+
+📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ishrathtech&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishrathtech&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+---
+
+<p align="center">
+  <b>✨ DREAM • CODE • BUILD ✨</b>
+  <br/>
+  <i>Learning today. Building tomorrow.</i> 💜
+</p>

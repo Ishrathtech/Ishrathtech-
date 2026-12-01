@@ -1,9 +1,9 @@
-Hey, I'm Ishrath Begum!
+💜 Hey, I'm Ishrath Begum!
 
 🎓 B.Tech CSE (AI & ML) Student | Aspiring Developer
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ishrathtech&show_icons=true&theme=radical&hide_border=true" height="165"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=600&lines=DREAM+%E2%80%A2+CODE+%E2%80%A2+BUILD;Learning+Python+%F0%9F%90%8D;Building+my+developer+journey+%F0%9F%92%9C" />
 </p>
 
 ---
@@ -72,8 +72,7 @@ A word-guessing game built using Python.
 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ishrathtech&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishrathtech&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ishrathtech&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117" height="165"/>
 </p>
 
 ---

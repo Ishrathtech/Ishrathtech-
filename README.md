@@ -1,4 +1,4 @@
-markdown💜 Hey, I'm Ishrath Begum!
+Hey, I'm Ishrath Begum!
 
 🎓 B.Tech CSE (AI & ML) Student | Aspiring Developer
 
